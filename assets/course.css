@@ -6,7 +6,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-body { margin: 0; color: var(--text); background: var(--paper); font: 1.03125rem/1.7 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; overflow-wrap: anywhere; }
+body { margin: 0; color: var(--text); background: var(--paper); font: 1.03125rem/1.7 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; overflow-x: hidden; overflow-wrap: anywhere; }
 button, input, textarea { font: inherit; }
 a { color: var(--blue); text-underline-offset: 4px; }
 button, summary { cursor: pointer; }

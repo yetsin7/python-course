@@ -8,6 +8,8 @@ const path = require("node:path");
 
 global.window = {};
 require("./locales/es/project-path.js");
+require("./assets/course-content.js");
+require("./locales/es/game-course.js");
 const project = window.PROJECT_PATH;
 const workspace = fs.mkdtempSync(path.join(os.tmpdir(), "course-project-"));
 const folder = path.join(workspace, project.folder);
